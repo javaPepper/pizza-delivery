@@ -1,0 +1,22 @@
+@font-face {
+  font-family: "Muller";
+  src: url(../fonts/MullerRegular.woff2) format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --color-dark-background: #210A01;
+  --color-light-orange: #FE9C1C;
+  --color-orange: #FF5E2A;
+  --color-border-orange: #FF5924;
+  --color-font-dark-grey: #515151;
+  --color-font-light-grey: #A3A3A3;
+  --color-light-grey: #FFF;
+
+  --container-width: 1254px;
+  --container-padding-x: 130px;
+
+  --font-family-regular: "Muller", sans-serif;
+}
